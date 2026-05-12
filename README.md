@@ -1,0 +1,2 @@
+# GenericDelegate-
+for generic delegate 
